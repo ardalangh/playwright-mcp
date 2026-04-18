@@ -1,29 +1,22 @@
 {
-  "name": "@playwright/mcp",
+  "name": "@simul8r/playwright-mcp",
   "version": "0.0.70",
-  "description": "Playwright Tools for MCP",
+  "description": "Simul8r Playwright MCP - Enhanced Playwright MCP with recording and execution tools",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/microsoft/playwright-mcp.git"
+    "url": "git+https://github.com/ardalangh/playwright-mcp.git"
   },
-  "homepage": "https://playwright.dev",
+  "homepage": "https://github.com/ardalangh/playwright-mcp",
   "engines": {
     "node": ">=18"
   },
   "author": {
-    "name": "Microsoft Corporation"
+    "name": "Simul8r"
   },
   "license": "Apache-2.0",
-  "mcpName": "io.github.microsoft/playwright-mcp",
   "scripts": {
-    "lint": "node update-readme.js",
-    "test": "playwright test",
-    "ctest": "playwright test --project=chrome",
-    "ftest": "playwright test --project=firefox",
-    "wtest": "playwright test --project=webkit",
-    "dtest": "MCP_IN_DOCKER=1 playwright test --project=chromium-docker",
     "build": "echo OK",
-    "npm-publish": "npm run lint && npm run test && npm publish"
+    "npm-publish": "npm publish"
   },
   "exports": {
     "./package.json": "./package.json",
